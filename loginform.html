@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>
+			Login Form
+		</title>
+		<style>
+			.style{
+				height:310px;
+				width:25%;
+				background-color:#F5F5F5;
+				margin-left:35%;
+				margin-top:10%;
+				border:1px solid black;
+			}
+			.login{
+				height:40px;
+				width:26%;
+				background-color:#F5F5F5;
+				font-size:40px;
+				padding:3%;
+				margin-left:33%;
+			}
+			.margin
+			{
+				margin-left:10%;
+			}
+			.margin1{
+				margin-top:5%;
+			}
+			.margin2{
+				margin-left:19%;
+				margin-top:10%;
+			}
+			.fsize{
+				font-size:18px;
+			}
+			.input{
+				height:25px;
+				width:85%;
+				border-radius:5px;
+			}
+			.submit{
+				height:30px;
+				width:86%;
+				border-radius:5px;
+				font-size:20px;
+			}
+			.color{
+				background-color:#66cdaa;
+			}
+		</style>
+	</head>
+	<body>
+		<section class="style">
+			<div class="login">
+				Login
+			</div>
+			<form method="post" action="hello.html" class="margin fsize">
+				<p>
+					<label for="email"> Email :</label><br>
+					<input type="email" id="email" name="email" class="input" required>
+				</p>
+					<label for="pwd"> Password : </label> <br>
+					<input type="password" id="pwd" name="pwd" class="input" required> 
+				<p class="margin1">
+					<input type="submit" value="submit" class="submit color">
+				</p>
+			</form>
+			<p class="margin2">
+				Not have an account?
+				<a href="signupform.html">
+					Sign Up Here
+				</a>
+			</p>
+		</section>
+	</body>
+</html>
